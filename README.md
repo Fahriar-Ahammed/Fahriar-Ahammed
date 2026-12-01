@@ -70,6 +70,8 @@
 |:---|:---|
 | 🚀 [**Laravel Simple Webhook Deployer**](https://github.com/Fahriar-Ahammed/Laravel-Simple-Webhook-Deployer-) | Deploy Laravel to any VPS with a single zero-dependency BASH script — `git push` and you're live, no CI/CD overhead |
 | ⚡ [**Laravel Shared Queue**](https://github.com/Fahriar-Ahammed/laravel-shared-queue) | Database-backed, cron-driven, retryable async tasks for shared hosting where Supervisor/Redis can't run |
+| 🗄️ [**Laravel Multi-Backup**](https://github.com/Fahriar-Ahammed/laravel-multibackup) | Back up your database to Local, Google Drive, and Cloudflare R2 — all at once, with tiered retention and automatic cleanup |
+| 🏗️ [**Multi-Tenant Ops Handbook**](https://github.com/Fahriar-Ahammed/laravel-multi-tenant-ops) | Field notes from running a multi-tenant Laravel SaaS in production — live migrations, per-tenant backups, restore drills, capacity planning |
 
 <br/>
 
@@ -129,6 +131,8 @@
 ## 📡 Open a Channel
 
 **Open to:** remote contract work · monthly retainers · senior backend/product engineering roles
+
+📍 Based in Bangladesh (UTC+6) · 5+ hrs daily overlap with EU · 3 hrs with US-East
 
 <a href="mailto:fahriar.ahammed@outlook.com">
 <img src="https://img.shields.io/badge/Email-fahriar.ahammed%40outlook.com-0D0D2B?style=for-the-badge&logo=microsoftoutlook&logoColor=00E0FF&labelColor=0D0D2B" />
